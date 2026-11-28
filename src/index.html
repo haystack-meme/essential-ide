@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; worker-src 'self' blob:">
+  <title>Essential IDE</title>
+  <link rel="stylesheet" href="../node_modules/monaco-editor/min/vs/editor/editor.main.css">
+  <link rel="stylesheet" href="../node_modules/@vscode/codicons/dist/codicon.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="main-tabs"></div>
+  <div id="toolbar"></div>
+  <div id="pages"></div>
+  <div id="status-bar"></div>
+  <script src="themes.js"></script>
+  <script src="theme-colors.js"></script>
+  <script src="../node_modules/monaco-editor/min/vs/loader.js"></script>
+  <script src="explorer.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>
